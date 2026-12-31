@@ -58,6 +58,11 @@ and orders). Products in the seed have no photos yet, so cards show the letter p
 - **Payments:** DOKU checkout + cash on delivery
 - **Hosting:** Vercel (web export)
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code lives in a private repository.
